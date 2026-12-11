@@ -1,0 +1,37 @@
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Logs
+*.log
+logs/
+
+# Env files at repo root
+.env
+.env.local
+.env.*.local
+
+# compiled output
+/dist
+/tmp
+/out-tsc
+/*.tsbuildinfo
+
+# dependencies
+/node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
