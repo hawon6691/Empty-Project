@@ -2,7 +2,7 @@
 name: "🧾 Document "
 about: 문서 작업
 title: "[DOCS] "
-labels: document
+labels: docs
 assignees: ""
 ---
 
